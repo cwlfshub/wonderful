@@ -1,0 +1,2 @@
+// Source note: the current Canvas app is a React component and uses React, Tailwind CSS, shadcn/ui, lucide-react, and MediaPipe Hands.
+// The complete component source is available in the open Canvas named Air Draw Snowflake Studio.
