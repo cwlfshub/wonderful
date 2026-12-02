@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020617">
+  <title>Air Draw Snowflake Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><div><div class="eyebrow">❄ Camera-powered drawing</div><h1>Air Draw Snowflake Studio</h1><p>Move your index finger in the air. Pinch your index finger and thumb, or hold up only your index finger, to paint snowflakes and silver glitter.</p></div><div id="status" class="status">Tap Start Camera to begin</div></header>
+    <section id="stage" class="stage">
+      <video id="video" playsinline muted></video><div class="shade"></div><canvas id="canvas"></canvas>
+      <div id="guide" class="guide"><div class="guideBox"><div class="camera">📷</div><h2>Ready to draw in the air?</h2><p>Allow camera access, stand in good lighting, and keep your hand about 40–100 cm from the camera.</p><button id="guideStart" class="primary">▶ Start Camera</button></div></div>
+    </section>
+    <section class="controls">
+      <div class="buttons"><button id="start">▶ Start Camera</button><button id="flip" disabled>↻ Flip Camera</button><button id="clear">⌫ Clear</button><button id="save">⇩ Save Art</button></div>
+      <div class="size"><span>✨</span><label for="brush">Flake size</label><input id="brush" type="range" min="9" max="34" value="18"><button id="toggleGuide" class="link">Hide guide</button></div>
+    </section>
+    <p class="note">Camera images stay in your browser and are used only for live hand tracking. Best in Chrome, Edge, or Safari over HTTPS.</p>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,14 +1,16 @@
-# Air Draw Snowflake Studio
+# Air Draw Snowflake Studio - standalone
 
-The app created in this chat is currently a single React source component in the Copilot Canvas/Page named **Air Draw Snowflake Studio**.
+Files:
+- index.html
+- style.css
+- app.js
 
-It uses:
-- React
-- Tailwind CSS
-- shadcn/ui Button and Card
-- lucide-react icons
-- MediaPipe Hands loaded from jsDelivr at runtime
-- Browser MediaDevices / getUserMedia camera API
-- HTML Canvas for snowflakes and glitter
+## Run
+Camera access normally requires HTTPS, or localhost during development. Do not double-click index.html and expect camera access to work in every browser.
 
-No separate HTML, CSS, or vanilla JavaScript source files were created when the Page was generated. The file included here records that source structure rather than inventing files that did not exist.
+For local testing, serve this folder from localhost, for example with VS Code Live Server. Then open the localhost URL in Chrome or Edge.
+
+For a phone, deploy the three web files to an HTTPS host and open that HTTPS address on the phone. Allow camera permission when prompted.
+
+## Dependency
+The page loads MediaPipe Hands from jsDelivr at runtime, so an internet connection is required for hand tracking.
